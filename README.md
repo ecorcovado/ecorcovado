@@ -20,4 +20,4 @@ This GitHub serves as an active technical log where I document:
 **Security Focus Areas:** Log Analysis, SIEM Fundamentals, Network Traffic Analysis, MITRE ATT&CK
 
 ### Connect
-* [LinkedIn](linkedin.com/in/ecorcovado)
+* [LinkedIn](https://linkedin.com/in/ecorcovado)
